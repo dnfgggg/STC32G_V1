@@ -12,7 +12,10 @@
 #include "OS_system.h"
 
 
-
+void mid_usb_init(void)
+{
+    
+}
 
 
 
